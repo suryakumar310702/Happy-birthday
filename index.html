@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Bijayalakshmi ❤️</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+text-align:center;
+color:white;
+overflow-x:hidden;
+}
+
+.container{
+padding:30px;
+}
+
+h1{
+font-size:40px;
+animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{ text-shadow:0 0 10px white; }
+to{ text-shadow:0 0 30px white; }
+}
+
+.message{
+max-width:800px;
+margin:auto;
+font-size:20px;
+line-height:1.8;
+background:rgba(255,255,255,0.15);
+padding:20px;
+border-radius:20px;
+}
+
+.btn{
+padding:15px 25px;
+margin:10px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+background:white;
+color:#ff4f81;
+font-weight:bold;
+}
+
+.hidden{
+display:none;
+margin-top:20px;
+font-size:20px;
+background:rgba(255,255,255,0.15);
+padding:20px;
+border-radius:20px;
+}
+
+img{
+width:250px;
+border-radius:20px;
+margin:10px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+.heart{
+position:fixed;
+font-size:25px;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-100px);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎂 Happy Birthday Bijayalakshmi ❤️</h1>
+
+<div class="message">
+My Dearest Bijayalakshmi,
+
+Today is one of the most special days of my life because it is the day my favorite person was born.
+
+You are my comfort, my happiness, my safe place, and the reason behind so many of my smiles. Every moment spent with you becomes a beautiful memory that I cherish deeply.
+
+I wish you endless happiness, success, peace, good health, and all the love your heart deserves. No matter where life takes us, I want you to know that you will always have a special place in my heart.
+
+Thank you for being you. Thank you for filling my life with love and warmth.
+
+Happy Birthday, my love. ❤️
+
+Forever Yours,
+Suryakumar 🫶
+</div>
+
+<br>
+
+<button class="btn" onclick="showLetter()">💌 Read My Letter</button>
+<button class="btn" onclick="showReasons()">❤️ Why I Love You</button>
+<button class="btn" onclick="showSurprise()">🎁 Open Surprise</button>
+
+<div id="letter" class="hidden">
+You make every ordinary day feel special. Your smile brightens my darkest moments and your love makes me feel at home. ❤️
+</div>
+
+<div id="reasons" class="hidden">
+❤️ Your beautiful heart<br>
+❤️ Your kindness<br>
+❤️ Your smile<br>
+❤️ The way you care<br>
+❤️ The happiness you bring into my life
+</div>
+
+<div id="surprise" class="hidden">
+🌹 No matter how many birthdays pass, I will always be grateful that our paths crossed. Happy Birthday My Princess ❤️
+</div>
+
+<br><br>
+
+<h2>📸 Our Memories</h2>
+
+<!-- Replace these with your own photo links later -->
+<img src="https://via.placeholder.com/250x300.png?text=Photo+1">
+<img src="https://via.placeholder.com/250x300.png?text=Photo+2">
+
+</div>
+
+<script>
+function showLetter(){
+document.getElementById("letter").style.display="block";
+}
+
+function showReasons(){
+document.getElementById("reasons").style.display="block";
+}
+
+function showSurprise(){
+document.getElementById("surprise").style.display="block";
+}
+
+function createHeart(){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*3+3)+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000);
+}
+
+setInterval(createHeart,500);
+</script>
+
+</body>
+</html>
